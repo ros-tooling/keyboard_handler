@@ -20,6 +20,7 @@
 #include <string>
 #include <unordered_map>
 #include <atomic>
+#include <exception>
 #include <thread>
 #include <tuple>
 #include <stdexcept>
