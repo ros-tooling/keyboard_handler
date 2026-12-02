@@ -16,6 +16,7 @@
 #define KEYBOARD_HANDLER__KEYBOARD_HANDLER_WINDOWS_IMPL_HPP_
 
 #include <atomic>
+#include <exception>
 #include <thread>
 #include <unordered_map>
 #include <stdexcept>
